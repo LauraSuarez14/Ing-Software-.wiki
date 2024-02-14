@@ -1,1 +1,2 @@
-|Codigo
+|Código|Nombre corto|Prioridad|
+|------|------|-----|
