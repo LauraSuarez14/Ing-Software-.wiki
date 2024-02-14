@@ -16,5 +16,6 @@
 ### Formatos
 * [F01 Listado de requerimientos](F01-Listado-de-requerimientos)
 * [F02 Casos de uso](F02-Casos-de-uso)
-* [F03 Caso de uso](caso-de-uso)
-* [Historias de usuario](Historias-de-usuario)
+* [F03 Caso de uso](F03-caso-de-uso)
+* [F04 Lista Historias de usuario](F04-Lista-Historias-de-usuario)
+* [F05 Historias de usuario](F05-Historias-de-usuario)
