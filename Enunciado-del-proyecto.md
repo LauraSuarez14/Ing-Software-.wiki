@@ -1,5 +1,5 @@
 Se va a generar un campeonato. Para realizar 1 campeonato tiene 2 opciones, cada equipo  dispone su estadio para jugar o la organización asigna de los 3 estadios que tiene a  dispocision.
-Diseñado por Giovanni Briceño (vinni) 
+Diseñado por Ximena Suarez y Andres Ortegon
 Los Equipos se pueden registrar al campeonato. Sus datos nombre, uniforme, técnico,  dirección, Estadio en el que jugará.  
 El campeonato se puede sortear las fechas de todos contra todos con un número par de  equipos.  
 El administrador puede registrar partido por partido, resultado goles, jugador que hace el  gol, marcando si es autogol, y minuto del gol (0 a 90). 
