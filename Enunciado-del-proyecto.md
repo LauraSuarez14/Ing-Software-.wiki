@@ -1,4 +1,4 @@
-Se va a generar un campeonato. cada equipo  dispone su estadio para jugar.
+Se va a generar un campeonato y cada equipo  dispone su estadio para jugar.
 
 Los Equipos se pueden registrar al campeonato. Sus datos nombre, uniforme, técnico,  dirección, Estadio en el que jugará.  
 El campeonato se puede sortear las fechas de todos contra todos con un número par de  equipos.  
