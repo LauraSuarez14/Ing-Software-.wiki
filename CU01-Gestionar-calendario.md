@@ -1,0 +1,21 @@
+|campo | Información|
+|:--- |:---   |
+|Autor | | 
+|Nombre | Gestionar calendario |
+|Descripción |Permite a los administradores sortear las fechas de todos contra todos con un numero par de equipos|
+|Datos de salida |Programacion del proximo partido a jugar de cada equipo|
+|Actor | Usuario |
+|Base de requerimiento | RQ02|
+|Condiciones previas | existencia del equipo, numero par de equipos |
+|Postcondiciones | N/A|
+|Bosquejo | N/A|
+
+Flujo 
+-----------------------------------------------------------------------------------------------------------------------------------------
+
+| autor | sistema |
+|:---   |:---     |
+|       | 1. El administrador del sistema ingresa al sistema.|
+|       | 2. El administrador selecciona la opción de "Generar Calendario de Partidos".|
+|       | 3. El sistema verifica que el número de equipos sea par.|
+|       | 4. El sistema genera el calendario de partidos de todos contra todos, asignando fechas y equipos enfrentados para cada fecha.|
