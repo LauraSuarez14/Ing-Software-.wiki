@@ -3,12 +3,13 @@
 |Autor | | 
 |Nombre | Gestionar calendario |
 |Descripción |Permite a los administradores sortear las fechas de todos contra todos con un numero par de equipos|
-|Datos de salida |Programacion del proximo partido a jugar de cada equipo|
+|Datos de Entrada |Nombre del equipo, Nombre del estadio|
+|Datos de salida |N/A|
 |Actor | Usuario |
 |Base de requerimiento | RQ02|
 |Condiciones previas | existencia del equipo, numero par de equipos |
-|Postcondiciones | N/A|
-|Bosquejo | N/A|
+|Postcondiciones | Mostrar mensaje para saber si se pudo crear o no el calendario de los partidos|
+|Mockup | N/A|
 
 Flujo 
 -----------------------------------------------------------------------------------------------------------------------------------------
