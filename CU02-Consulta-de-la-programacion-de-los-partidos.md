@@ -8,7 +8,7 @@
 |Actor | Usuario |
 |Base de requerimiento | RQ03|
 |Condiciones previas | existencia del equipo, estadio del equipo |
-|Postcondiciones | Visualiza en pantalla un calendario con la programacion del proximo partido a jugar de cada equipo|
+|Postcondiciones | N/A|
 |Mockcup | N/A|
 
 Flujo 
