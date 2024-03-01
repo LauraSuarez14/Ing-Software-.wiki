@@ -16,8 +16,8 @@ Flujo
 
 | autor | sistema |
 |:---   |:---     |
-|       | 1. El administrador del sistema ingresa al sistema.|
-|       | 2. El administrador selecciona la opción de "Registrar Resultado de Partido".|
+| 1. El administrador del sistema ingresa al sistema.       ||
+|2. El administrador selecciona la opción de "Registrar Resultado de Partido".       | |
 |       | 3. El sistema solicita ingresar el resultado del partido, incluyendo los goles marcados por cada equipo y los jugadores que marcaron.|
 |       | 4. El sistema verifica si algún gol fue autogol y lo marca en consecuencia.|
 |       | 5. El sistema guarda el resultado del partido en la base de datos.|
