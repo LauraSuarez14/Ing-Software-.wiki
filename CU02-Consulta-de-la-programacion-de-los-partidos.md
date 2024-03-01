@@ -4,10 +4,10 @@
 |Nombre | Consulta de la programación de los partidos |
 |Descripción | Permite a los usuarios consultar fecha y lugar donde se disputara el próximo partido de su equipo|
 |Datos de entrada |Nombre del equipo|
-|Datos de salida |nombre equipo, fecha partido, lugar partido.|
+|Datos de salida |Nombre equipo, fecha partido, lugar partido.|
 |Actor | Usuario |
 |Base de requerimiento | RQ03|
-|Condiciones previas | existencia del equipo, estadio del equipo |
+|Condiciones previas | Existencia del equipo, estadio del equipo |
 |Postcondiciones | N/A|
 |Mockcup | N/A|
 
