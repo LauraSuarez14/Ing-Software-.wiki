@@ -3,7 +3,7 @@
 |Autor | | 
 |Nombre | Consulta de la programación de los partidos |
 |Descripción | Permite a los usuarios consultar fecha y lugar donde se disputara el próximo partido de su equipo|
-|Datos de entrada |N/A|
+|Datos de entrada |Nombre del equipo|
 |Datos de salida |nombre equipo, fecha partido, lugar partido.|
 |Actor | Usuario |
 |Base de requerimiento | RQ03|
