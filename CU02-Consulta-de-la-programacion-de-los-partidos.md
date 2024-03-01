@@ -19,3 +19,9 @@ Flujo
 |1. El administrador del sistema ingresa al sistema.       ||
 |2. El administrador selecciona la opción de "Ver Programación de Partidos".       ||
 |       |3. El sistema muestra una lista de los partidos programados de cada equipo, para cada partido, se muestra el equipo local, el equipo visitante, el estadio y la fecha del partido.|
+
+Excepciones 
+--------------------------------------------------------------------------------------------------------------------------------------------------
+| paso  |  solucion |
+|:---  | :---  |
+|       |      |
