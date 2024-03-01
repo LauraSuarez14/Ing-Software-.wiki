@@ -14,7 +14,7 @@
 Flujo 
 -----------------------------------------------------------------------------------------------------------------------------------------
 
-| autor | sistema |
+| Actor | Sistema |
 |:---   |:---     |
 | 1. El administrador del sistema ingresa al sistema.       ||
 | 2. El administrador selecciona la opción de "Ver Tabla de Posiciones".       ||
