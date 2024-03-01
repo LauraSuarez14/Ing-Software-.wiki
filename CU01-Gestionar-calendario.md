@@ -16,7 +16,7 @@ Flujo
 
 | autor | sistema |
 |:---   |:---     |
-|       | 1. El administrador del sistema ingresa al sistema.|
-|       | 2. El administrador selecciona la opción de "Generar Calendario de Partidos".|
-|       | 3. El sistema verifica que el número de equipos sea par.|
-|       | 4. El sistema genera el calendario de partidos de todos contra todos, asignando fechas, lugar y equipos enfrentados para cada fecha.|
+| 1. El administrador del sistema ingresa al sistema.       ||
+|2. El administrador selecciona la opción de "Generar Calendario de Partidos".       | |
+|3. El sistema verifica que el número de equipos sea par.       | |
+|4. El sistema genera el calendario de partidos de todos contra todos, asignando fechas, lugar y equipos enfrentados para cada fecha.       | |
