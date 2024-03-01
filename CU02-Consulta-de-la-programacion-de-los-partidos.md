@@ -1,6 +1,6 @@
 |campo | Información|
 |:--- |:---   |
-|Autor |@Pipo0527 29/02/2024 | 
+|Autor |@Pipo0527 - 29/02/2024 | 
 |Nombre | Consulta de la programación de los partidos |
 |Descripción | Permite a los usuarios consultar fecha y lugar donde se disputara el próximo partido de su equipo|
 |Datos de entrada |Nombre del equipo|
