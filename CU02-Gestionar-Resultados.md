@@ -8,7 +8,7 @@
 |Actor | Usuario |
 |Base de requerimiento | RQ04|
 |Condiciones previas | existencia del equipo, existencia del partido jugado|
-|Postcondiciones | N/A|
+|Postcondiciones | Muestra un mensaje que confirme el registro de los resultados|
 |Bosquejo | N/A|
 
 Flujo 
