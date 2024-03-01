@@ -3,7 +3,7 @@
 |Autor | | 
 |Nombre | Consulta de la tabla de posiciones |
 |Descripción |Permite a los usuarios consultar GF-GC-GD-PJ-PP-PE-PG -Puntos de su equipo|
-|Datos de entrada |N/A|
+|Datos de entrada |nombre del equipo, resultados partidos|
 |Datos de salida |tabla con nombre del equipo y GF-GC-GD-PJ-PP-PE-PG -Puntos. |
 |Actor | Usuario |
 |Base de requerimiento | RQ07|
