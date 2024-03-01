@@ -1,6 +1,6 @@
 |campo | Información|
 |:--- |:---   |
-|Autor | @LauraSuarez14 29/02/2024 | 
+|Autor | Laura Suárez 29/02/2024 | 
 |Nombre | Gestionar calendario |
 |Descripción |Permite a los administradores sortear las fechas de todos contra todos con un número par de equipos|
 |Datos de Entrada |Nombre del equipo, Nombre del estadio|
