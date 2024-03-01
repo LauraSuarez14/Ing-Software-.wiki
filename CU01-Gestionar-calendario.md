@@ -2,7 +2,7 @@
 |:--- |:---   |
 |Autor | | 
 |Nombre | Gestionar calendario |
-|Descripción |Permite a los administradores sortear las fechas de todos contra todos con un numero par de equipos|
+|Descripción |Permite a los administradores sortear las fechas de todos contra todos con un número par de equipos|
 |Datos de Entrada |Nombre del equipo, Nombre del estadio|
 |Datos de salida |N/A|
 |Actor | Usuario |
