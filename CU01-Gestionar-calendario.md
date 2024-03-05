@@ -2,7 +2,7 @@
 |:--- |:---   |
 |Autor | Laura Suárez 29/02/2024 | 
 |Nombre | Gestionar calendario |
-|Descripción |Permite a los administradores sortear las fechas de todos contra todos con un número par de equipos y generar el calendario de partidos de manera equitativa y aleatoria, asegurando una competencia justa y variada a lo largo del campeonato.|
+|Descripción |Permite a los administradores sortear las fechas de todos contra todos con un número par de equipos y generar el calendario de partidos de manera equitativa y aleatoria, asegurando que cada equipo tenga un número igual de partidos en casa y como visitante, evitando posibles desequilibrios en la competencia.|
 |Datos de Entrada |Nombre del equipo, Nombre del estadio|
 |Datos de salida |N/A|
 |Actor | Usuario |
