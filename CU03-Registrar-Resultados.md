@@ -27,3 +27,4 @@ Excepciones
 |Paso|Solución|
 |:---   |:---     |
 |5. La información recibida es incompleta o no cumple con los requisitos. |El sistema notifica al usuario responsable y solicita la corrección antes de proceder.  |
+|3. Los datos no son válidos o no coinciden con el calendario. |El sistema informa al usuario sobre el error y solicita la corrección.  |
