@@ -25,4 +25,5 @@ Excepciones
 --------------------------------------------------------------------------------------------------------------------------------------------------
 | paso  |  solucion |
 |:---  | :---  |
-|2. al generar el calendario de los partidos,        |      |
+|El número de equipos es impar        | El sistema notifica al administrador y detiene el proceso, sugiriendo la incorporación de un equipo adicional |
+|El proceso de generación del calendario no puede llevarse a cabo por problemas técnicos o de configuración |El sistema muestra un mensaje de error detallando la naturaleza del problema. |
