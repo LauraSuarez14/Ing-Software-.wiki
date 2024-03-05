@@ -1,13 +1,13 @@
 |campo | Información|
 |:--- |:---   |
 |Autor | | 
-|Nombre | Gestonar Resultados |
+|Nombre | Gestionar Resultados |
 |Descripción |Permite a administradores registrar partido por partido el resultado de goles, nombre del jugador que hace el gol o autogol, y el minuto en el que se realiza el gol (0 a 90)|
 |Datos de entrada |Nombre de los equipos, resultado en goles, nombre del jugador que hace el gol o autogol, y el minuto en el que se realiza el gol|
 |Datos de salida |N/A|
 |Actor | Usuario |
 |Base de requerimiento | RQ04|
-|Condiciones previas | existencia del equipo, existencia del partido jugado|
+|Condiciones previas | Existencia del equipo,se ha generado el calendario de partidos, existencia del partido jugado|
 |Postcondiciones | Muestra un mensaje que confirme el registro de los resultados|
 |Mockup| N/A|
 
