@@ -8,7 +8,7 @@
 |Actor | Usuario |
 |Base de requerimiento | RQ02|
 |Condiciones previas | Existencia del equipo, número par de equipos |
-|Postcondiciones | Mostrar mensaje para saber si se pudo crear o no el calendario de los partidos|
+|Postcondiciones | Mostrar mensaje para saber si se pudo crear o no el calendario de los partidos.En caso de exito se mostrará el siguiente mensaje. "El calendario de partidos se ha generado exitosamente y está listo para su revisión.", en caso de fracaso, se mostrará el siguiente mensaje "No se pudo generar el calendario de partidos. Por favor, revisa la configuración del torneo y vuelve a intentarlo." |
 |Mockup | N/A|
 
 Flujo 
