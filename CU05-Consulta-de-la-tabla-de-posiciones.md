@@ -1,13 +1,13 @@
-|campo | Información|
+|Campo | Información|
 |:--- |:---   |
 |Autor | | 
 |Nombre | Consulta de la tabla de posiciones |
 |Descripción |Permite a los usuarios consultar GF-GC-GD-PJ-PP-PE-PG -Puntos de su equipo|
-|Datos de entrada |nombre del equipo, resultados partidos|
-|Datos de salida |tabla con nombre del equipo y GF-GC-GD-PJ-PP-PE-PG -Puntos. |
+|Datos de entrada |Nombre del equipo, resultados partidos|
+|Datos de salida |Tabla con nombre del equipo y GF-GC-GD-PJ-PP-PE-PG -Puntos. |
 |Actor | Usuario |
 |Base de requerimiento | RQ07|
-|Condiciones previas | existencia del equipo, existencia de los partidos jugados|
+|Condiciones previas | Existencia del equipo, existencia de los partidos jugados|
 |Postcondiciones | N/A|
 |Mockup | N/A|
 
