@@ -5,3 +5,4 @@
 |[CU03](https://github.com/LauraSuarez14/Ing-Software-/wiki/CU03-Registrar-Resultados)|Gestionar resultados|Alta|
 |[CU04](https://github.com/LauraSuarez14/Ing-Software-/wiki/CU04-Consulta-de-los-resultados-de-los-partidos)|Consulta de los resultados de los partidos|Media|
 |[CU05](https://github.com/LauraSuarez14/Ing-Software-/wiki/CU05-Consulta-de-la-tabla-de-posiciones)|Consulta de la tabla de posiciones|Media|
+|[CU06](https://github.com/LauraSuarez14/Ing-Software-/wiki/CU05-Consulta-de-la-tabla-de-posiciones)|Registrar equipos en el campeonato|Alta|
