@@ -7,7 +7,7 @@
 |Datos de salida |N/A|
 |Actor | Usuario |
 |Base de requerimiento | RQ02|
-|Condiciones previas | existencia del equipo, numero par de equipos |
+|Condiciones previas | Existencia del equipo, número par de equipos |
 |Postcondiciones | Mostrar mensaje para saber si se pudo crear o no el calendario de los partidos|
 |Mockup | N/A|
 
