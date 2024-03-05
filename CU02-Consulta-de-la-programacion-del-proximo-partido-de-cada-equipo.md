@@ -24,4 +24,4 @@ Excepciones
 --------------------------------------------------------------------------------------------------------------------------------------------------
 | Paso  |  Solución |
 |:---  | :---  |
-|       |      |
+|3.  En caso de que el sistema esté en mantenimiento o no disponible.|Se notifica al cliente sobre la situación y se proporciona información adicional, como la hora estimada de restablecimiento del servicio.      |
