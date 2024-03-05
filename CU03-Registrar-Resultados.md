@@ -21,3 +21,9 @@ Flujo
 |       | 3. El sistema solicita ingresar el resultado del partido, incluyendo los goles marcados por cada equipo y los jugadores que marcaron.|
 |       | 4. El sistema verifica si algún gol fue autogol y lo marca en consecuencia.|
 |       | 5. El sistema guarda el resultado del partido en la base de datos.|
+
+Excepciones
+--------------------------------------------------------------------------------------------------------------------------------------------
+|Paso|Solución|
+|:---   |:---     |
+|5. La información recibida es incompleta o no cumple con los requisitos. |El sistema notifica al usuario responsable y solicita la corrección antes de proceder.  |
