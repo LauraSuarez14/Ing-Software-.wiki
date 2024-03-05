@@ -7,8 +7,8 @@
 |Datos de salida |N/A|
 |Actor | Usuario |
 |Base de requerimiento | RQ04|
-|Condiciones previas | Existencia del equipo,se ha generado el calendario de partidos, existencia del partido jugado|
-|Postcondiciones | Muestra un mensaje que confirme el registro de los resultados|
+|Condiciones previas | Existencia del equipo, se ha generado el calendario de partidos, existencia del partido jugado|
+|Postcondiciones | Muestra un mensaje que confirme el registro de los resultados. El mensaje es "Se han registrado los resultados exitosamente"|
 |Mockup| N/A|
 
 Flujo 
