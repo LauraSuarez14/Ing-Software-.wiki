@@ -2,7 +2,7 @@
 |:--- |:---   |
 |Autor | | 
 |Nombre | Consulta de la tabla de posiciones |
-|Descripción |Permite a los usuarios consultar GF-GC-GD-PJ-PP-PE-PG -Puntos de su equipo|
+|Descripción |Permite a los usuarios consultar la tabla de posiciones actualizada, la cual mostrará goles a favor, goles en contra, diferencia de goles, partidos jugados, partidos perdidos, partidos empatados, partidos ganados y puntos de cada equipo, ordenados por puntos, goles a favor y partidos ganados.|
 |Datos de entrada |Nombre del equipo, resultados partidos|
 |Datos de salida |Tabla con nombre del equipo y GF-GC-GD-PJ-PP-PE-PG -Puntos. |
 |Actor | Usuario |
