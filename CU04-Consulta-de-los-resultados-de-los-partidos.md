@@ -20,6 +20,7 @@ Flujo
 | 2. El administrador selecciona la opción de "Ver Resultados de Partidos".       ||
 |       | 3. El sistema muestra una lista de los partidos jugados y sus resultados.|
 |       | 4. Para cada partido, se muestra el resultado de goles, el jugador que hizo el gol (indicando si fue autogol) y el minuto del gol.|
+
 Excepciones 
 --------------------------------------------------------------------------------------------------------------------------------------------------
 | Paso  |  Solución |
