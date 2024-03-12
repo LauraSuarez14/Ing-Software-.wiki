@@ -2,7 +2,7 @@
 |:--- |:---   |
 |Autor |Felipe Ortegon - 29/02/2024 | 
 |Nombre | Consulta de la programación del próximo partido de cada equipo |
-|Descripción | Permite a los usuarios consultar fecha y lugar donde se disputara el próximo partido de su equipo|
+|Descripción | Permite a los usuarios consultar fecha y lugar donde se disputara el próximo partido mostrando el equipo local, el equipo visitante, el estadio en el que se jugará y la fecha en el que se jugará el partido|
 |Datos de entrada |Nombre equipo local, nombre del equipo visitante|
 |Datos de salida |Nombre equipo local, nombre del equipo visitante, fecha partido, lugar partido.|
 |Actor | Usuario |
