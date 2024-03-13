@@ -2,7 +2,7 @@
 |:--- |:---   |
 |Autor | | 
 |Nombre | Suma de los puntos de cada equipo |
-|Descripción | El sistema El sistema debe realizar la suma detallada de los resultados y goles de los partidos jugados para actualizar de manera precisa la tabla de posiciones del campeonato |
+|Descripción | El sistema debe realizar la suma detallada de los resultados y goles de los partidos jugados para actualizar de manera precisa la tabla de posiciones del campeonato |
 |Datos de entrada |Nombre equipo, resultado de goles, resultado partido, nombre jugador que marcó gol|
 |Datos de salida |N/A|
 |Actor | Sistema |
