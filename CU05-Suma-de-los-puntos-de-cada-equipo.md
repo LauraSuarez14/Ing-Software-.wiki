@@ -2,13 +2,13 @@
 |:--- |:---   |
 |Autor | | 
 |Nombre | Suma de los puntos de cada equipo |
-|Descripción | El sistema realiza la suma de los puntos de cada equipo para obtener la tabla actualizada|
-|Datos de entrada |Nombre equipo, resultado de goles, resultado partido|
+|Descripción | El sistema El sistema debe realizar la suma detallada de los resultados y goles de los partidos jugados para actualizar de manera precisa la tabla de posiciones del campeonato |
+|Datos de entrada |Nombre equipo, resultado de goles, resultado partido, nombre jugador que marcó gol|
 |Datos de salida |N/A|
 |Actor | Sistema |
 |Base de requerimiento | RQ06|
-|Condiciones previas | existencia del equipo, existencia del partido|
-|Postcondiciones | N/A|
+|Condiciones previas | existencia de los equipos, existencia del partido|
+|Postcondiciones |N/A|
 |Mockup| N/A|
 
 Flujo 
@@ -25,4 +25,4 @@ Excepciones
 --------------------------------------------------------------------------------------------------------------------------------------------------
 | Paso  |  Solución |
 |:---  | :---  |
-|1.  En caso de que el sistema no tenga acceso a los resultados de los partidos|Se muestra un mensaje de error y se le solicita al administrador intentar nuevamente      |
+|1.  En caso de que el sistema no tenga acceso a los resultados de los partidos|Se muestra un mensaje de error "No se ha podido ingresar a los resultados, intente nuevamente" y se le solicita al administrador intentar nuevamente      |
