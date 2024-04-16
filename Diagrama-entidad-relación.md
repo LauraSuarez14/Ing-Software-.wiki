@@ -1,1 +1,2 @@
-![Untitled](https://github.com/LauraSuarez14/Ing-Software-/assets/126531251/07903daa-2992-4462-bf41-80fd89a2b4d7)
+
+![Untitled (3)](https://github.com/LauraSuarez14/Ing-Software-/assets/126531251/71792b62-9e38-4646-bea9-8e69b435cb0f)
